@@ -1,0 +1,9 @@
+GOOGLE_GENAI_USE_VERTEXAI=1
+GOOGLE_CLOUD_PROJECT=
+GOOGLE_CLOUD_LOCATION=
+WORKER_MODEL=gemini-3.5-flash
+
+# browse your workspaces/collections. Without it, the offline file importer still
+# works. Key: https://go.postman.co/settings/me/api-keys
+POSTMAN_API_KEY=
+POSTMAN_MCP_TOOLS=minimal
